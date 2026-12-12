@@ -2,11 +2,11 @@
 
 Windows only for now. Mac version: coming later. [ภาษาไทย](manual-th.md)
 
-> **We do NOT collect any driver data.** Your logs, laps, telemetry and project files stay on your computer and belong to you. We only collect anonymous app-usage events (which screens and features are used, and errors) and your licence and sign-in info.
+> **We do not collect your driver data.** Your logs, laps, telemetry and project files stay on your computer and belong to you. The one exception is AI coaching, which is off until you turn it on (see the AI section). Otherwise we only collect anonymous app-usage events (which screens and features are used, and errors) and your licence and sign-in info.
 
 ## 1. Download and install
 
-1. Open the [latest release](https://github.com/AthosLab/ninetifac-app/releases/latest) and download `NinetifacAI-Setup-<version>-x64.exe`. (On a Windows on ARM PC, download the `arm64` one.)
+1. Open the [latest release](https://github.com/AthosLab/ninetifac-app/releases/latest) and download `NinetifacAI-Setup-<version>-x64.exe`. (On a Windows on ARM PC, download the `arm64` one; on a 32-bit Windows 10 PC, the `x86` one.)
 2. Run it. Because the alpha is not code-signed yet, Windows SmartScreen may show "Windows protected your PC".
    - Click **More info**.
    - Then click **Run anyway**.
@@ -20,7 +20,7 @@ Installing also makes `.nfl` project files open with Ninetifac AI when you doubl
 ## 2. Sign in and your licence
 
 - Click **Sign in with Google**. Your browser opens; sign in with the **same Google account you used on the alpha form** (the site gives your account a licence the moment you apply).
-- Alpha licence: one person, one computer at a time, access until **31 December 2026**. You get Bench (all dashes), Corners and Training. **AI features are coming later**; AI Coach and the AI analysis of corners show "AI features are coming soon".
+- Alpha licence: one person, one computer at a time, access until **31 December 2026**. You get Bench (all dashes), Corners and Training. **AI coaching is optional**; until you have turned it on, AI Coach and the AI analysis of corners show "AI features are coming soon".
 - The app needs the internet to start. While it is running it checks in with the Ninetifac server regularly. If it cannot reach the server for **1 hour**, it locks and shows **Reconnect to continue**. Your work is kept. Reconnect (or press **Try now**) and it unlocks by itself. After 2 minutes offline a banner counts down the time left.
 - If you sign in on a second computer, the app asks you to take over from the first one.
 - To sign out, open **Account** (bottom left) and choose Log out.
@@ -46,15 +46,29 @@ Supported formats:
 | Source | File |
 |---|---|
 | Assetto Corsa (MoTeC) | `.ld` |
+| iRacing | `.ibt` (from `Documents\iRacing\telemetry`) |
 | RaceBox | CSV |
 | RaceChrono | CSV v3 (comma separated) |
 | VBOX | `.vbo` |
 | AiM | `.xrk` |
 | Ninetifac log | `.nflog` / `.nfl` |
+| Any other logger or app | CSV: you match the columns yourself (see below) |
 
-iRacing `.ibt` files cannot be read yet. If a file does not open, the app tells you why (for example an unsupported export). You can only compare laps from the same car on the same track.
+If a file does not open, the app tells you why (for example an unsupported export). You can only compare laps from the same car on the same track.
 
 ![Import a log](images/import-log.png)
+
+### Any other CSV: match the columns yourself
+
+If your logger or app is not in the list, choose **Other CSV file** (under Sim racing or Real car). Prepare the file like this:
+
+1. Row 1 is the column names. Every row below it is one moment in time, in time order.
+2. One file is one session: one car, one track, one run of laps.
+3. Needed: a time column (seconds, milliseconds, or a date and time), speed, and a way to find the laps: a lap number, the distance in the lap, or GPS latitude and longitude (real car).
+4. Optional: throttle, brake, gear, steering, RPM, GPS, G forces, tyre or brake temperatures, suspension. More columns give more dashes.
+5. Numbers only, with a dot for decimals. Commas, semicolons or tabs between values all work. Leave a cell empty when there is no value.
+
+Click **Save template CSV** to get an example file in this shape. After you choose your file, the **Match your columns** screen lists every column with the first values. The app guesses from the names; for each column choose what it is (Time, Speed, Throttle, Brake, GPS latitude ...) and its unit (for example km/h, m/s or mph, or 0 to 100 % or 0 to 1). Leave columns you do not need on **Ignore**, or choose **Keep as extra channel** to carry them in under their own name. The **Import** button turns on when Time, Speed and a way to find laps are set. The file stays on your computer.
 
 ## 5. Bench
 
@@ -71,7 +85,7 @@ Bench is where you look at laps side by side.
 
 ## 6. Corners
 
-Corners finds each corner from where you slow down and shows a breakdown for the two laps: brake point, speed at braking, peak brake, minimum speed, apex, gear, throttle point, exit speed and time in corner. Pick a corner on the left; the map and the speed, throttle and brake charts zoom in (double-click a chart to reset). You can add your own comment for each corner. AI feedback arrives in a later version.
+Corners finds each corner from where you slow down and shows a breakdown for the two laps: brake point, speed at braking, peak brake, minimum speed, apex, gear, throttle point, exit speed and time in corner. Pick a corner on the left; the map and the speed, throttle and brake charts zoom in (double-click a chart to reset). You can add your own comment for each corner. AI feedback is optional (see the AI section).
 
 ![Corners](images/corners.png)
 
@@ -93,7 +107,7 @@ Use **Help, then Send feedback** (or the Feedback button). Choose Bug, Idea or O
 
 ## 10. AI features
 
-AI Coach and AI corner analysis are not part of the alpha. They show **AI features are coming soon**. When they arrive, they will send corner data to a server for analysis, and we will ask for your consent first.
+AI Coach and AI corner analysis are optional. You turn them on at the alpha page of the website, then restart the app; until then they show **AI features are coming soon**. When you ask for AI feedback, the app sends the track and car name, session date, lap times, corner figures, your corner comments and coach chat messages directly to an AI service, through our server, to write the answer. Log files, GPS traces and project files are not sent, and we do not save those figures, messages or answers. You can turn AI off on the same page. Each person can use up to US$5 of AI during the alpha, within a monthly allowance shown in the app.
 
 ![AI coming soon](images/ai-coming-soon.png)
 
@@ -119,7 +133,7 @@ Where things are: program in `%LOCALAPPDATA%\Programs\Ninetifac AI`, your data i
 
 ## 13. Privacy in one paragraph
 
-We do **not** collect any driver data: no logs, laps, lap times, telemetry, GPS, track or car names, file names or paths, comments, or screenshots. We collect anonymous app-usage events (which screens and features are used, import format and file-size range, and errors with file paths removed), your licence and sign-in info (Google email and your device), and the feedback you choose to send.
+We do **not** collect your driver data: no log files, GPS or screenshots, and no file names or paths. Without AI coaching we also never receive laps, lap times, telemetry, track or car names or your comments. We collect anonymous app-usage events (which screens and features are used, import format and file-size range, and errors with file paths removed), your licence and sign-in info (Google email and your device), the feedback you choose to send, and, if you use AI, its cost and token counts.
 
 ## 14. Contact
 

@@ -8,21 +8,21 @@ Ninetifac AI is a desktop app for racing drivers. Load a log from your sim or da
 
 **[Download the latest Windows installer](https://github.com/AthosLab/ninetifac-app/releases/latest)**
 
-Get `NinetifacAI-Setup-<version>-x64.exe` (most PCs). On a Windows on ARM PC, get the `arm64` file. A `SHA256SUMS.txt` file next to them lets you check the download.
+Get `NinetifacAI-Setup-<version>-x64.exe` (most PCs). On a Windows on ARM PC, get the `arm64` file; on a 32-bit Windows 10 PC, get the `x86` file. A `SHA256SUMS.txt` file next to them lets you check the download.
 
 The alpha is not code-signed yet, so Windows SmartScreen will warn you the first time: choose **More info**, then **Run anyway**. Step by step instructions are in the manual.
 
 ## System requirements
 
-- Windows 10 (version 1809 or newer) or Windows 11, 64-bit (x64 or ARM64)
+- Windows 10 (version 1809 or newer, 32-bit or 64-bit) or Windows 11 (x64, ARM64 or x86 installer). Windows XP, 7 and 8 are not supported.
 - An internet connection to start the app and to stay signed in (the app locks if it cannot reach the Ninetifac server for 1 hour)
 - A Google account (the same one you used on the alpha form)
 
 ## Alpha terms
 
 - Everyone who applied on the Ninetifac website gets access, until **31 December 2026**.
-- AI features are coming later. In the alpha they are shown as "coming soon".
-- **We do NOT collect any driver data: your logs, laps, telemetry and project files stay on your computer and belong to you. We only collect anonymous app-usage events (which screens and features are used, and errors) and your licence and sign-in info.**
+- AI coaching is optional. Turn it on yourself at the alpha page of the website, then restart the app. Until then the app shows "coming soon".
+- **We do not collect your driver data: your logs, laps, telemetry and project files stay on your computer and belong to you. The one exception is AI coaching, which is off until you turn it on. Otherwise we only collect anonymous app-usage events (which screens and features are used, and errors) and your licence and sign-in info.**
 - Feedback you send from inside the app (Help, then Send feedback) contains only what you type, an optional rating, the app and Windows version, and the screen name. Never paste lap data into it.
 - The alpha is provided as is, without warranty.
 
