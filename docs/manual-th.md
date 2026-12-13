@@ -6,7 +6,7 @@
 
 ## 1. ดาวน์โหลดและติดตั้ง
 
-1. เปิดหน้า [รุ่นล่าสุด](https://github.com/AthosLab/ninetifac-app/releases/latest) แล้วดาวน์โหลดไฟล์ `NinetifacAI-Setup-<เวอร์ชัน>-x64.exe` (ถ้าใช้ Windows บน ARM ให้โหลดไฟล์ `arm64` ถ้าใช้ Windows 10 แบบ 32 บิตให้โหลดไฟล์ `x86`)
+1. เปิดหน้า [รุ่นล่าสุด](https://github.com/AthosLab/ninetifac-app/releases/latest) แล้วดาวน์โหลดไฟล์ `NinetifacAI-Setup-<เวอร์ชัน>-x64.exe` (ถ้าใช้ Windows บน ARM ให้โหลดไฟล์ `arm64`)
 2. เปิดไฟล์ตัวติดตั้ง รุ่นอัลฟ่านี้ยังไม่ได้ลงนามดิจิทัล Windows SmartScreen จึงอาจขึ้นข้อความ "Windows protected your PC" (Windows ปกป้องพีซีของคุณ)
    - กด **ข้อมูลเพิ่มเติม (More info)**
    - แล้วกด **เรียกใช้อยู่ดี (Run anyway)**

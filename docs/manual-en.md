@@ -6,7 +6,7 @@ Windows only for now. Mac version: coming later. [ภาษาไทย](manual-
 
 ## 1. Download and install
 
-1. Open the [latest release](https://github.com/AthosLab/ninetifac-app/releases/latest) and download `NinetifacAI-Setup-<version>-x64.exe`. (On a Windows on ARM PC, download the `arm64` one; on a 32-bit Windows 10 PC, the `x86` one.)
+1. Open the [latest release](https://github.com/AthosLab/ninetifac-app/releases/latest) and download `NinetifacAI-Setup-<version>-x64.exe`. (On a Windows on ARM PC, download the `arm64` one.)
 2. Run it. Because the alpha is not code-signed yet, Windows SmartScreen may show "Windows protected your PC".
    - Click **More info**.
    - Then click **Run anyway**.
