@@ -2,6 +2,8 @@
 
 Ninetifac AI is a desktop app for racing drivers. Load a log from your sim or data logger, compare laps side by side, look at every corner, and see the track, weather and map. It runs on your computer and your files stay on your computer.
 
+**New: Driver Report.** After you import a log, the app opens a report that shows what to work on, corner by corner, with your best line next to a problem line and a progress score. It is built on your PC from your own files, uses no AI, and nothing leaves your computer. See the manual.
+
 **Alpha, Windows only for now.** Mac version: coming later.
 
 ## Download
@@ -21,7 +23,7 @@ The alpha is not code-signed yet, so Windows SmartScreen will warn you the first
 ## Alpha terms
 
 - Everyone who applied on the Ninetifac website gets access, until **31 December 2026**.
-- AI coaching is optional. Turn it on yourself at the alpha page of the website, then restart the app. Until then the app shows "coming soon".
+- AI coaching is optional. Turn it on yourself at the alpha page of the website, then restart the app. Until then the app shows "AI coaching is off".
 - **We do not collect your driver data: your logs, laps, telemetry and project files stay on your computer and belong to you. The one exception is AI coaching, which is off until you turn it on. Otherwise we only collect anonymous app-usage events (which screens and features are used, and errors) and your licence and sign-in info.**
 - Feedback you send from inside the app (Help, then Send feedback) contains only what you type, an optional rating, the app and Windows version, and the screen name. Never paste lap data into it.
 - The alpha is provided as is, without warranty.
